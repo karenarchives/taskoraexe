@@ -5,6 +5,7 @@ Taskora adalah aplikasi Windows untuk mengelola tugas agar pekerjaan tetap terat
 ## Daftar Isi
 
 - [Tampilan](#tampilan)
+- [Fitur](#fitur)
 - [Kebutuhan Sistem](#kebutuhan-sistem)
 - [Cara Menjalankan](#cara-menjalankan)
 - [Cara Kerja](#cara-kerja)
@@ -13,9 +14,24 @@ Taskora adalah aplikasi Windows untuk mengelola tugas agar pekerjaan tetap terat
 
 ## Tampilan
 
-| Halaman Masuk | Daftar Tugas |
-|:---:|:---:|
-| <img src="docs/screenshots/masuk.png" alt="Halaman masuk Taskora"> | <img src="docs/screenshots/tugas.png" alt="Daftar tugas Taskora"> |
+### Beranda
+
+![Halaman beranda Taskora](docs/screenshots/beranda.png)
+
+### Daftar Tugas
+
+![Halaman tugas Taskora](docs/screenshots/tugas.png)
+
+## Fitur
+
+Taskora ditujukan untuk mahasiswa UIN SGD Bandung.
+
+- **Tugas:** tambah, cari, urutkan menurut deadline, dan saring berdasarkan prioritas atau status.
+- **Alarm deadline:** berbunyi pada H-1, 1 jam sebelumnya, dan saat terlambat, dengan suara yang bisa dipilih. Alarm berjalan selama halaman tugas terbuka.
+- **Perkuliahan:** menu mata kuliah, jadwal, kalender, kelompok, dan catatan.
+- **Fokus:** sesi fokus dan Focus Shield.
+- **Pemantauan:** pengingat, riwayat, dan progres.
+- **Lainnya:** ganti tema dan tombol Buka eKnows.
 
 ## Kebutuhan Sistem
 
